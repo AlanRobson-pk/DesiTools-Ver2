@@ -92,6 +92,15 @@ document.addEventListener('DOMContentLoaded', function() {
             pricing: "premium",
             image: "https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80",
             link: "https://github.com/features/copilot"
+        },
+        {
+            id: 7,
+            name: "Agent QA",
+            description: "Source-available framework for evaluating AI agents on repeatable browser and mobile tasks. The package has no software fee for permitted use; configured model, browser, or device providers may charge.",
+            category: ["Code", "Testing"],
+            pricing: "free",
+            image: "https://opengraph.githubassets.com/1/vostride/agent-qa",
+            link: "https://github.com/vostride/agent-qa"
         }
     ];
 
